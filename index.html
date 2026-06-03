@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Archer</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="nav">
+        <h1 class="title">Хуйнею пострадав називається</h1>
+        <p class="text">Потрогай лук</p>
+      </div>
+      <div class="wrapper_archer">
+        <div class="archer_box">
+          <div id="archer" class="archer">
+            <div class="bowstring bowstring_top">
+              <svg viewBox="0 0 30 200">
+                <!-- M 1 2 Q 0 210 15 200-->
+                <path
+                  id="bowstring_top"
+                  d="M 0 0 Q 0 0 0 200"
+                  stroke="#fff"
+                  stroke-width="3"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div class="bowstring bowstring_bottom">
+              <svg viewBox="0 0 30 200">
+                <!-- M 15 0 Q 0 -10 0 200-->
+                <path
+                  id="bowstring_bottom"
+                  d="M 0 0 Q 0 200 0 201"
+                  stroke="#fff"
+                  stroke-width="3"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div class="arrow">
+              <svg viewBox="0 0 160 12">
+                <!-- shaft -->
+                <line
+                  x1="0"
+                  y1="6"
+                  x2="140"
+                  y2="6"
+                  stroke="#fff"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+
+                <!-- arrow head -->
+                <path
+                  d="M 140 1 L 160 6 L 140 11"
+                  fill="none"
+                  stroke="#fff"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+
+                <!-- feathers -->
+                <path
+                  d="M 20 6 L 5 0"
+                  stroke="#fff"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M 20 6 L 5 12"
+                  stroke="#fff"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div class="tree">
+              <svg viewBox="0 0 200 400">
+                <path
+                  id="tree"
+                  d="M 0 0 C 100 120, 100 280, 0 400"
+                  stroke="#fff"
+                  stroke-width="7"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <!-- d="M 0 0 C 180 120, 180 280, 0 400" -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wrapper_target">
+        <div class="target"></div>
+      </div>
+    </div>
+    <script type="module" src="./scripts/script.js"></script>
+  </body>
+</html>
